@@ -18,7 +18,7 @@ COPY requirements.txt ./
 RUN pip install --no-cache-dir -r requirements.txt
 
 
-# Copy the rest of the code
+# Copy the rest of the code.
 COPY . .
 
 # Copy .env file into the image (for python-dotenv)
